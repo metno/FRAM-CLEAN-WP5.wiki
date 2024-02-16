@@ -1,0 +1,1 @@
+Discussion of the results. The first script is testing out the data and exploring its quality. It probably does not look at the right aspects of the fish statistics, as I don't really know what I'm looking for. This is a first attempt to connect climate information to fish statistics. 
